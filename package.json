@@ -1,0 +1,12 @@
+{
+  "name": "tpm-be-miniproject1-jurnal-seduh",
+  "version": "1.0.0",
+  "description": "Jurnal Seduh - prototype aplikasi web pencatat seduhan kopi (HTML + Vanilla JS ES Modules)",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": ["javascript", "es-modules", "dom", "async-await"],
+  "license": "MIT"
+}
